@@ -6,7 +6,7 @@
 
 [![Order-to-Cash Demovideo](media/poster-de.jpg)](https://youtu.be/duHKRMka48Q)
 
-> Dieses Repository ist die Fallstudie: was das Produkt kann und wie gut es funktioniert. Die Anwendung selbst ist proprietär und nicht veröffentlicht; **der Quellcode ist auf Anfrage erhältlich.** Halden Bikes, seine Kunden und Adressen sind erfunden; es fließt kein echtes Geld und niemand wird angeschrieben.
+> Dieses Repository ist die Fallstudie: was das Produkt kann und wie gut es funktioniert. Die Anwendung selbst ist proprietär und nicht veröffentlicht; **ein Code-Einblick ist im Vorstellungsgespräch möglich.** Halden Bikes, seine Kunden und Adressen sind erfunden; es fließt kein echtes Geld und niemand wird angeschrieben.
 
 ---
 
@@ -68,4 +68,4 @@ n8n für den Bestell-Workflow, Next.js und TypeScript für den Shop und seine Si
 
 ---
 
-Gebaut von [Shabbir](https://shabbir.pro). Quellcode auf Anfrage.
+Gebaut von [Shabbir](https://shabbir.pro). Code-Einblick im Vorstellungsgespräch möglich.
