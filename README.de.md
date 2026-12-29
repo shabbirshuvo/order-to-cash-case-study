@@ -6,7 +6,7 @@
 
 [![Order-to-Cash Demovideo](media/poster-de.jpg)](https://youtu.be/duHKRMka48Q)
 
-> Dieses Repository ist die Fallstudie: was das Produkt kann und wie gut es funktioniert. Die Anwendung selbst ist proprietär und nicht veröffentlicht; **ein Code-Einblick ist im Vorstellungsgespräch möglich.** Halden Bikes, seine Kunden und Adressen sind erfunden; es fließt kein echtes Geld und niemand wird angeschrieben.
+> Dieses Repository ist die Fallstudie: was das Produkt kann und wie gut es funktioniert. Der Quellcode ist nicht öffentlich; **ein Code-Einblick ist im Vorstellungsgespräch möglich.** Halden Bikes, seine Kunden und Adressen sind erfunden; es fließt kein echtes Geld und niemand wird angeschrieben.
 
 ---
 

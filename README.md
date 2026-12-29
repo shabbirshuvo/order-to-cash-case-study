@@ -6,7 +6,7 @@
 
 [![Order-to-Cash demo video](media/poster-en.jpg)](https://youtu.be/zbdu560CXRg)
 
-> This repository is the case study: what the product does and how well it works. The application is proprietary and not published; **a code walkthrough is available in interviews.** Halden Bikes, its customers and its addresses are fictional; no real money moves and nobody is contacted.
+> This repository is the case study: what the product does and how well it works. The source code is not public; **a code walkthrough is available in interviews.** Halden Bikes, its customers and its addresses are fictional; no real money moves and nobody is contacted.
 
 ---
 
